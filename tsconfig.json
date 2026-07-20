@@ -7,7 +7,9 @@
     "rootDir": ".",
     "outDir": "./dist",
     "paths": {
-      "@src/*": ["./src/*"]
+      "@src/*": ["./src/*"],
+       "@libs/*": ["./src/libs/*"],
+      "@db/*": ["./src/db/*"]
     }
   },
   "include": ["./src/**/*"],
